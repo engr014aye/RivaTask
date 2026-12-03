@@ -1,0 +1,57 @@
+com.baghammai.rivatask.app-material-ripple-release-0 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\04a51005af85abde43318760e0a1791f\transformed\material-ripple-release\res
+com.baghammai.rivatask.app-navigation-common-2.8.4-1 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\13b1b0bc959aad0bf1c34430b1870716\transformed\navigation-common-2.8.4\res
+com.baghammai.rivatask.app-material3-release-2 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\151870796c13ada6601bae960fd934aa\transformed\material3-release\res
+com.baghammai.rivatask.app-lifecycle-runtime-ktx-release-3 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\1d43a13751df52c9c9db245c56bbdb63\transformed\lifecycle-runtime-ktx-release\res
+com.baghammai.rivatask.app-lifecycle-viewmodel-ktx-2.8.7-4 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2025755330609941369dfe18e3b8c89f\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.baghammai.rivatask.app-ui-release-5 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2a02823c9b3b547a0aecc45d92f02555\transformed\ui-release\res
+com.baghammai.rivatask.app-customview-poolingcontainer-1.0.0-6 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2cf13958168b532d9f3620ec9d7b704b\transformed\customview-poolingcontainer-1.0.0\res
+com.baghammai.rivatask.app-core-1.15.0-7 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\3ba7d05c0348d237444858fdd5938c82\transformed\core-1.15.0\res
+com.baghammai.rivatask.app-room-runtime-2.6.1-8 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\3cd26a399ce9de78528930a7c01ace84\transformed\room-runtime-2.6.1\res
+com.baghammai.rivatask.app-navigation-compose-2.8.4-9 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\40082084f4d1fa24b34c27a4207f9939\transformed\navigation-compose-2.8.4\res
+com.baghammai.rivatask.app-savedstate-1.2.1-10 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\52187e99d00752f9af787e23bceded50\transformed\savedstate-1.2.1\res
+com.baghammai.rivatask.app-lifecycle-viewmodel-savedstate-2.8.7-11 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\523844fa197438c748f2b98f89bca82a\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.baghammai.rivatask.app-navigation-common-ktx-2.8.4-12 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\523ec9c7dc3d666f9a4e016b7bbaeb77\transformed\navigation-common-ktx-2.8.4\res
+com.baghammai.rivatask.app-ui-graphics-release-13 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5279d868661bac9c45c79d0e9018d375\transformed\ui-graphics-release\res
+com.baghammai.rivatask.app-emoji2-1.3.0-14 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\61d6ba0a3238ea07fda0d0d25d5b4d95\transformed\emoji2-1.3.0\res
+com.baghammai.rivatask.app-lifecycle-runtime-compose-release-15 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\6994e7b3b8c28200177efc1816645edf\transformed\lifecycle-runtime-compose-release\res
+com.baghammai.rivatask.app-annotation-experimental-1.4.1-16 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\702ce2eb7cd1c591aa4fe40ca2af0627\transformed\annotation-experimental-1.4.1\res
+com.baghammai.rivatask.app-room-ktx-2.6.1-17 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\718bf95514e250f2bb4562126228097d\transformed\room-ktx-2.6.1\res
+com.baghammai.rivatask.app-lifecycle-livedata-core-2.8.7-18 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\757196cf93072b8ca2f524d7c47b41b5\transformed\lifecycle-livedata-core-2.8.7\res
+com.baghammai.rivatask.app-sqlite-2.4.0-19 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\777f42a6303a40b04e6674506d04639a\transformed\sqlite-2.4.0\res
+com.baghammai.rivatask.app-lifecycle-runtime-release-20 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8008db033a2159c369ebd17297d64d16\transformed\lifecycle-runtime-release\res
+com.baghammai.rivatask.app-ui-unit-release-21 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8322b7bca7e9504023d2c7eb8545a790\transformed\ui-unit-release\res
+com.baghammai.rivatask.app-graphics-path-1.0.1-22 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\87166d9034a512fa29491cb902f9035d\transformed\graphics-path-1.0.1\res
+com.baghammai.rivatask.app-ui-text-release-23 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\878948b0d0a663498508d04a5313addd\transformed\ui-text-release\res
+com.baghammai.rivatask.app-profileinstaller-1.3.1-24 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\89ff14ccfe55884a33706787f9fe2945\transformed\profileinstaller-1.3.1\res
+com.baghammai.rivatask.app-ui-tooling-preview-release-25 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8b4864cc66c9ca23d65caf0f4a68778c\transformed\ui-tooling-preview-release\res
+com.baghammai.rivatask.app-sqlite-framework-2.4.0-26 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8e9aedba9bc56529fc834ab8e7f638ba\transformed\sqlite-framework-2.4.0\res
+com.baghammai.rivatask.app-activity-1.9.3-27 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\93a7aa9b560f9011e62fd0b32fbd743e\transformed\activity-1.9.3\res
+com.baghammai.rivatask.app-core-ktx-1.15.0-28 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\9d02ce684995de526982b3208f5b6fe1\transformed\core-ktx-1.15.0\res
+com.baghammai.rivatask.app-animation-core-release-29 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a8d5e8b35db1959d4a624bc3c9eecf94\transformed\animation-core-release\res
+com.baghammai.rivatask.app-ui-geometry-release-30 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b1c196f4b037cb8322a6098679680122\transformed\ui-geometry-release\res
+com.baghammai.rivatask.app-foundation-release-31 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b3145c06f6955166c6008ff86680c71f\transformed\foundation-release\res
+com.baghammai.rivatask.app-material-icons-core-release-32 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b557e20b65a90f2cfaaf2a3fdfbd9f06\transformed\material-icons-core-release\res
+com.baghammai.rivatask.app-savedstate-ktx-1.2.1-33 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\bafd943963a53609bccb636f0f9742df\transformed\savedstate-ktx-1.2.1\res
+com.baghammai.rivatask.app-activity-ktx-1.9.3-34 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\c3de9912496511a6f73fa9db54ca90fa\transformed\activity-ktx-1.9.3\res
+com.baghammai.rivatask.app-navigation-runtime-2.8.4-35 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\c82d5774a69705a3803eac512079f284\transformed\navigation-runtime-2.8.4\res
+com.baghammai.rivatask.app-tracing-1.2.0-36 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\caca607b3fe2d0e22c934b185dc5d07b\transformed\tracing-1.2.0\res
+com.baghammai.rivatask.app-animation-release-37 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\cda6ac3c025c8ea6418fb527d0207469\transformed\animation-release\res
+com.baghammai.rivatask.app-core-runtime-2.2.0-38 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\cee2f2ca2bd61ad2345a73acd2a493e3\transformed\core-runtime-2.2.0\res
+com.baghammai.rivatask.app-startup-runtime-1.1.1-39 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d04575ee34eb9a173fa3db905c46b101\transformed\startup-runtime-1.1.1\res
+com.baghammai.rivatask.app-navigation-runtime-ktx-2.8.4-40 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d2a5b4399a30e1aaa85b39acead000c7\transformed\navigation-runtime-ktx-2.8.4\res
+com.baghammai.rivatask.app-runtime-release-41 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d5ab29eed658599f4bd34950a2644f4f\transformed\runtime-release\res
+com.baghammai.rivatask.app-lifecycle-process-2.8.7-42 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d5d7dfd681f5546d49de34901b7f1aac\transformed\lifecycle-process-2.8.7\res
+com.baghammai.rivatask.app-runtime-saveable-release-43 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\d7b384588ebdcbcb2d1a4724d2feb338\transformed\runtime-saveable-release\res
+com.baghammai.rivatask.app-activity-compose-1.9.3-44 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\da8d8235b6d79e3ba3b84e19a1278338\transformed\activity-compose-1.9.3\res
+com.baghammai.rivatask.app-ui-util-release-45 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e0fad4d67b12515a6b953de9cc16fa88\transformed\ui-util-release\res
+com.baghammai.rivatask.app-foundation-layout-release-46 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e6e27998ec5ee7822b558f3fbc0c9cef\transformed\foundation-layout-release\res
+com.baghammai.rivatask.app-lifecycle-viewmodel-compose-release-47 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e868da8892e282f73b32dd5c147f56bf\transformed\lifecycle-viewmodel-compose-release\res
+com.baghammai.rivatask.app-material-icons-extended-release-48 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\f28655aab67f2fd1082bb3422957d6dd\transformed\material-icons-extended-release\res
+com.baghammai.rivatask.app-lifecycle-viewmodel-release-49 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\fff4874046ebef5a959633e9efeabeaa\transformed\lifecycle-viewmodel-release\res
+com.baghammai.rivatask.app-resValues-50 D:\Antigravity\RivaTask\app\build\generated\res\resValues\release
+com.baghammai.rivatask.app-packageReleaseResources-51 D:\Antigravity\RivaTask\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.baghammai.rivatask.app-packageReleaseResources-52 D:\Antigravity\RivaTask\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.baghammai.rivatask.app-merged-not-compiled-resources-53 D:\Antigravity\RivaTask\app\build\intermediates\merged-not-compiled-resources\release
+com.baghammai.rivatask.app-release-54 D:\Antigravity\RivaTask\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.baghammai.rivatask.app-main-55 D:\Antigravity\RivaTask\app\src\main\res
+com.baghammai.rivatask.app-release-56 D:\Antigravity\RivaTask\app\src\release\res
